@@ -1,0 +1,11 @@
+{
+  "bio_test": {
+    "name": "Aasiyah Ali Syed",
+    "role": "Full Stack AI Developer",
+    "skills": ["React", "FastAPI", "PostgreSQL", "Docker"]
+  },
+  "project_test": {
+    "title": "Smart Chatbot System",
+    "tech_stack": ["Python", "Grok API", "MongoDB"]
+  }
+}
